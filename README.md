@@ -60,14 +60,6 @@ Phone: 7993043029
 
 🚀 Installation & Setup
 
-Clone the repository:
-
-git clone gh repo clone nanduganugapenta/Ruchi-homes
-
-Navigate to the project folder:
-
-cd react
-
 Install dependencies:
 
 npm install
@@ -75,12 +67,6 @@ npm install
 Run the development server:
 
 npm run dev
-
-Open the local URL displayed in your terminal.
-
-🌐 Live Website
-
-Add your deployed website URL here.
 
 👨‍💻 Developer
 
