@@ -1,16 +1,89 @@
-# React + Vite
+🏠 Ruchi Homes – Ladies Hostel
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive and user-friendly website for Ruchi Homes Ladies Hostel, located in Perungudi, Chennai.
 
-Currently, two official plugins are available:
+The website helps students and working women explore room facilities, accommodation options and contact details.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌟 Features
 
-## React Compiler
+Modern and attractive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Fully responsive design
 
-## Expanding the ESLint configuration
+Room sharing options (1, 2, 3, 4, 5 ,6&7sharing)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Food facilities
+
+Free Wi-Fi
+
+CCTV security
+
+Laundry facilities
+
+WhatsApp enquiry option
+
+Contact information
+
+💻 Technologies Used
+
+React.js
+
+JavaScript
+
+HTML5
+
+CSS3
+
+Vite
+
+📍 Hostel Details
+
+Name: Ruchi Homes Ladies Hostel
+
+Location: Perungudi, Chennai, Tamil Nadu
+
+Room Types: 1, 2, 3, 4, 5 ,6&7 Sharing
+
+Facilities:
+
+Food
+
+Wi-Fi
+
+CCTV
+
+Laundry
+
+📞 Contact
+
+Phone: 7993043029
+
+🚀 Installation & Setup
+
+Clone the repository:
+
+git clone gh repo clone nanduganugapenta/Ruchi-homes
+
+Navigate to the project folder:
+
+cd react
+
+Install dependencies:
+
+npm install
+
+Run the development server:
+
+npm run dev
+
+Open the local URL displayed in your terminal.
+
+🌐 Live Website
+
+Add your deployed website URL here.
+
+👨‍💻 Developer
+
+Ganugapenta Nanda Kumar
+
+GitHub: https://github.com/nanduganugapenta
