@@ -1,0 +1,152 @@
+/* ROOMS SECTION */
+
+.rooms {
+  background: #10100f;
+  padding: 100px 8%;
+  color: #ffffff;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-label {
+  color: #c9a44c;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 4vw, 45px);
+  margin-bottom: 22px;
+}
+
+.section-heading p:last-child {
+  color: #a5a29b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ROOM GRID */
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* ROOM CARD */
+
+.room-card {
+  background: #1b1a18;
+  border: 1px solid #302b20;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-7px);
+  border-color: #c9a44c;
+  box-shadow: 0 10px 25px rgba(201, 164, 76, 0.12);
+}
+
+
+
+.room-image {
+  height: 240px;
+  position: relative;
+  overflow: hidden;
+}
+
+.room-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.room-card:hover .room-image img {
+  transform: scale(1.05);
+}
+
+/* ROOM TAG */
+
+.room-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #c9a44c;
+  color: #10100f;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+/* ROOM INFORMATION */
+
+.room-info {
+  padding: 25px;
+}
+
+.room-info h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.room-info p {
+  color: #a5a29b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ENQUIRE BUTTON */
+
+.room-info a {
+  display: inline-block;
+  color: #c9a44c;
+  margin-top: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.room-info a:hover {
+  color: #e4c477;
+  transform: translateX(5px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .room-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .rooms {
+    padding: 65px 6%;
+  }
+
+  .room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .room-image {
+    height: 250px;
+  }
+
+  .room-info {
+    padding: 22px;
+  }
+}

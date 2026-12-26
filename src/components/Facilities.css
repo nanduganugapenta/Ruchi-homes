@@ -1,0 +1,96 @@
+.facilities {
+  background: #1b1a18;
+  padding: 100px 8%;
+  color: #ffffff;
+}
+
+/* Section Heading */
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-label {
+  color: #c9a44c;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 4vw, 45px);
+  margin-bottom: 22px;
+}
+
+.section-heading p:last-child {
+  color: #a5a29b;
+  font-size: 14px;
+}
+
+/* Facilities Grid */
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Facility Card */
+.facility-card {
+  text-align: center;
+  padding: 35px 20px;
+  background: #10100f;
+  border: 1px solid #302b20;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.facility-card:hover {
+  border-color: #c9a44c;
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(201, 164, 76, 0.12);
+}
+
+/* Facility Icon */
+.facility-icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+/* Facility Title */
+.facility-card h3 {
+  color: #c9a44c;
+  margin-bottom: 12px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Facility Description */
+.facility-card p {
+  color: #a5a29b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .facility-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .facilities {
+    padding: 65px 6%;
+  }
+
+  .facility-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-card {
+    padding: 30px 20px;
+  }
+}
